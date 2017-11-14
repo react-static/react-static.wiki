@@ -2,6 +2,23 @@ Pagination in react-static is no different than any other route.  When exporting
 
 Here is a very simple proof of concept function that demonstrates how to do this:
 ```javascript
+
+export default {
+  getRoutes: async () => {
+    const { data: posts } = await axios.get('https://jsonplaceholder.typicode.com/posts')
+    return [
+      {
+        path: '/',
+        component: 'src/containers/Home',
+      },
+      ...makePageRoutes(posts, 10, {
+        path: '/blog',
+        component: 'src/containers/Blog'
+      })
+    ]
+  }
+}
+
 function makePageRoutes (items, pageSize, route) {
   const itemsCopy = [...items] // Make a copy of the items
   const pages = [] // Make an array for all of the different pages
