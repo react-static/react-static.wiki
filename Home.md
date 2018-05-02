@@ -1,1 +1,0 @@
-Welcome to the react-static wiki! Hopefully we can help you with of your most common questions and use-cases here. Check the sidebar to the right to explore!
