@@ -5,5 +5,11 @@ The following questions are sourced from Slack, Issues, and just about anywhere 
 ### How does one contribute a new question/response to this FAQ?
 Use an h3 (`###`) for the question title, then place the response immediately below it.
 
-### Who will be the first to contribute to this FAQ?
-You? Maybe. 😉 The first person to do so gets to erase this question/answer!
+### How do I update my project to a new version of react-static?
+Go to your project folder and run
+
+```
+yarn upgrade react-static
+```
+
+Then head over to [Changelog](https://github.com/nozzle/react-static/blob/master/CHANGELOG.md) and make the manual changes if necessary.
