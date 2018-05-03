@@ -13,3 +13,7 @@ yarn upgrade react-static
 ```
 
 Then head over to [Changelog](https://github.com/nozzle/react-static/blob/master/CHANGELOG.md) and make the manual changes if necessary.
+
+### How do I add meta tags to every page base on route data?
+
+Make a component that accepts the meta tag props like `descriptions, canonicalUrl` and then render those tags in the `<Head>` component. See gist [here](https://gist.github.com/sudarshang/4576fbd351b5f0751b4178c015d47942) for a more detailed example
