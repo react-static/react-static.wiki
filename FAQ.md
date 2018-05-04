@@ -17,3 +17,10 @@ Then head over to [Changelog](https://github.com/nozzle/react-static/blob/master
 ### How do I add meta tags to every page base on route data?
 
 Make a component that accepts the meta tag props like `descriptions, canonicalUrl` and then render those tags in the `<Head>` component. See gist [here](https://gist.github.com/sudarshang/4576fbd351b5f0751b4178c015d47942) for a more detailed example
+
+### How do I get debug output from react-static?
+
+Run it so
+```
+react-static start --debug
+```
