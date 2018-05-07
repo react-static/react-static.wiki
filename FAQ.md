@@ -24,3 +24,10 @@ Run it so
 ```
 react-static start --debug
 ```
+
+### How do I change the port used by react-static start?
+
+See
+```
+config.devServer.port
+```
