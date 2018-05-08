@@ -31,3 +31,15 @@ See
 ```
 config.devServer.port
 ```
+
+### What's the node stage?
+
+The `node` stage is almost the same as `production`
+
+`node` means that the app is being compiled for execution in the node context
+This `node` bundle is needed for rendering all of the routes in SSR
+Since node does not directly support many of the features that browsers do, there is a separate (but similar) stage just for that
+eg. For some css setups, you may want to use `style-loader` in development, `extract-text-plugins` in production, and completely disable css importing in `node` since it doesn’t support it (edited)
+It is rare to check for `node` in the client
+And often that you will check for it in the `webpack` config option
+On the client, the main concern is whether `document` is available
