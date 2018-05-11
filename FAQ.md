@@ -43,3 +43,14 @@ eg. For some css setups, you may want to use `style-loader` in development, `ext
 It is rare to check for `node` in the client
 And often that you will check for it in the `webpack` config option
 On the client, the main concern is whether `document` is available
+
+### How to test react-static during development using the examples folder?
+
+In the react-static checkout directory run `yarn build`. The cd into the example/${template} folder and run
+
+```
+rm -rf node_modules/react-static
+ln -s -f ../../../ ./node_modules/react-static
+../../bin/react-static build
+```
+to build that example with your in development react-static code.
