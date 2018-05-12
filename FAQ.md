@@ -49,6 +49,7 @@ On the client, the main concern is whether `document` is available
 In the react-static checkout directory run `yarn build`. The cd into the example/${template} folder and run
 
 ```
+yarn install
 rm -rf node_modules/react-static
 ln -s -f ../../../ ./node_modules/react-static
 ../../bin/react-static build
