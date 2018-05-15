@@ -55,3 +55,7 @@ ln -s -f ../../../ ./node_modules/react-static
 ../../bin/react-static build
 ```
 to build that example with your in development react-static code.
+
+### To support IE 11, I need to add `babel-polyfill`. How to do this?
+
+`import 'babel/polyfill'` first line of ./src/index.js
