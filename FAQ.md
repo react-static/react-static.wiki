@@ -44,17 +44,12 @@ It is rare to check for `node` in the client
 And often that you will check for it in the `webpack` config option
 On the client, the main concern is whether `document` is available
 
-### How to test react-static during development using the examples folder?
+### How to test react-static during development using an example or other project?
 
-In the react-static checkout directory run `yarn build`. The cd into the example/${template} folder and run
-
-```
-yarn install
-rm -rf node_modules/react-static
-ln -s -f ../../../ ./node_modules/react-static
-../../bin/react-static build
-```
-to build that example with your in development react-static code.
+- Run `yarn link` in the react-static directory
+- Run `yarn start` in the react-static directory (this watches react-static for changes and rebuilds on the fly)
+- Run `yarn link react-static` in the directory you would like to test
+- You can now use react-static in that directory and it will use the previously linked modules from the main react-static directory
 
 ### To support IE 11, I need to add `babel-polyfill`. How to do this?
 
