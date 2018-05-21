@@ -1,5 +1,3 @@
-# FAQ
-
 The following questions are sourced from Slack, Issues, and just about anywhere else you can think of. Feel free to contribute by writing your own question/response, or contributing to existing responses.
 
 ### How does one contribute a new question/response to this FAQ?
